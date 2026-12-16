@@ -175,7 +175,7 @@ A Django-based clinic appointment management system designed to streamline inter
 
 My personal website showcasing my development journey, technical skills, projects and achievements.
 
-**Website:** [adarshpatil.tech](https://adarshpatil.tech/](https://adarshfolio.vercel.app/)
+**Website:** (https://adarshfolio.vercel.app/)
 
 ---
 
