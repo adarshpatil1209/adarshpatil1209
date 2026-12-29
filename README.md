@@ -209,21 +209,7 @@ My personal website showcasing my development journey, technical skills, project
 
 </div>
 
----
 
-## 🧠 Current Learning Roadmap
-
-| Area | Focus |
-|---|---|
-| Python | Advanced Python and problem solving |
-| DSA | Arrays, Linked Lists, Trees, Graphs and Hashing |
-| Backend | Django, REST APIs and PostgreSQL |
-| Machine Learning | Fundamentals, training and evaluation |
-| Generative AI | LLMs and AI-powered applications |
-| DevOps | Docker, CI/CD and deployment |
-| Open Source | Contributions and collaboration |
-
----
 
 ## 🤝 Let's Connect
 
