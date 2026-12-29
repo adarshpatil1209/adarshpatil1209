@@ -1,109 +1,103 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F3A5F&height=180&section=header&text=Adarsh%20Patil&fontSize=48&fontColor=E6EDF3&fontAlignY=38&desc=AI%2FML%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20Building%20Products&descAlignY=60&descSize=15" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:161b22&height=150&section=header" />
 
-### AI/ML Engineering Student · Full-Stack Developer · Product Builder
+<img src="https://www.gitskins.com/api/section/hero?username=adarshpatil1209&theme=satan" width="100%" alt="Adarsh Patil profile" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://adarshpatil.tech/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/adarsh-patil-409465383/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:adarshpatil862@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E6EDF3)](https://github.com/adarshpatil1209)
+<h3>AI/ML Engineering Student · Full-Stack Developer · Product Builder</h3>
 
-</div>
+Building software, exploring AI, and turning ideas into practical products.
 
----
+<a href="https://www.linkedin.com/in/adarsh-patil-409465383/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://adarshpatil.tech/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:adarshpatil862@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-## About Me
+<br/><br/>
 
-- 🎓 B.Tech CSE (AI & ML) student at KIT's College of Engineering, Kolhapur.
-- 💻 Interested in AI/ML engineering, backend development and GenAI applications.
-- 🚀 Building practical products and exploring startup ideas.
-- 🧠 Currently learning RAG, LangChain, LLM applications and DSA.
-- 🎯 Focused on building real-world projects and becoming internship-ready.
-
----
-
-## Profile Snapshot
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adarshpatil1209&theme=github_dark" />
+<img src="https://komarev.com/ghpvc/?username=adarshpatil1209&style=flat-square&color=58a6ff&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## Tech Stack
+## About
 
-<div align="center">
+I'm **Adarsh Patil**, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning at **KIT's College of Engineering, Kolhapur**.
 
-### Languages
+I enjoy building practical applications, exploring emerging technologies, and understanding how software products are designed and engineered.
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css&theme=dark" />
+- 🎓 B.Tech CSE (AI/ML) · 2025–2029
+- 📍 India
+- 🏗️ Building full-stack applications and AI-powered products.
+- 🧠 Exploring Machine Learning, Generative AI and RAG systems.
+- ⚙️ Strengthening Python, backend engineering and DSA.
+- 🏆 Top 4 Finalist — Tech Negotia Business Innovation Challenge.
+- 🤝 Google Student Ambassador — 2026.
 
-### Frameworks & Libraries
+> Small, useful work over vague claims.
 
-<img src="https://skillicons.dev/icons?i=django,flask,react,tailwind&theme=dark" />
+## Core Toolkit
 
-### Databases & Tools
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=adarshpatil1209&theme=satan" width="100%" alt="Core technology stack" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=postgres,supabase,git,github,docker,figma,vscode&theme=dark" />
+**Currently working with:** Python, C++, Django, React, PostgreSQL, Git and GitHub.
 
-### Currently Exploring
+**Currently exploring:** LangChain, RAG, LLM applications, Machine Learning, Docker and REST APIs.
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
+## Selected Work
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=adarshpatil1209&theme=satan" width="100%" alt="Selected GitHub projects" />
+</p>
 
----
-
-## Featured Projects
+### Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| [NestMate](https://github.com/adarshpatil1209/nestmate) | PG and room discovery platform connecting students and property owners. | Django, PostgreSQL |
-| [MediSlot](https://github.com/adarshpatil1209/MP-clinic-appointment-system) | Clinic appointment booking and management system. | Django, PostgreSQL |
-| [PomoXP](https://github.com/adarshpatil1209/Pomodoro-Study-Timer) | Productivity-focused Pomodoro timer. | React, Supabase |
-| [AgroSense-AI](https://github.com/adarshpatil1209/AgroSense-AI) | AI-powered agricultural advisory concept. | AI/ML |
+| [NestMate](https://github.com/adarshpatil1209/nestmate) | Student accommodation discovery platform connecting students and property owners. | Next.js, TypeScript, Supabase |
+| [MediSlot](https://github.com/adarshpatil1209/MP-clinic-appointment-system) | Clinic appointment management system with patient and doctor workflows. | Python, Django, SQL |
+| [PomoXP](https://github.com/adarshpatil1209/Pomodoro-Study-Timer) | Productivity-focused Pomodoro timer and study management application. | React, Vite, Supabase |
+| [AgroSense-AI](https://github.com/adarshpatil1209/AgroSense-AI) | Satellite intelligence for agricultural monitoring and precision irrigation. | Python, Remote Sensing, ML |
 
----
+## Achievements & Recognition
+
+- **Tech Negotia Business Innovation Challenge** — Top 4 Finalist.
+- **Google Student Ambassador** — Selected, 2026.
+- **Stranger Code** — Round 2.
+- **FedEx SMART Hackathon** — Participant, Shaastra 2026.
+- **ISRO Hackathon 2026** — Team Leader, AgroSense-AI.
 
 ## GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adarshpatil1209&bg_color=0D1117&color=8B949E&line=58A6FF&point=79C0FF&area=true&area_color=1F3A5F&hide_border=true&custom_title=Contribution%20Activity" />
+<img src="https://www.gitskins.com/api/section/heatmap?username=adarshpatil1209&theme=satan" width="100%" alt="GitHub contribution activity" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adarshpatil1209&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" />
+<br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshpatil1209&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=adarshpatil1209&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" />
+<img src="https://streak-stats.demolab.com?user=adarshpatil1209&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=FFFFFF&sideLabels=8B949E&dates=8B949E" width="75%" alt="GitHub contribution streak" />
 
 </div>
 
----
+## Connect
 
-## Achievements
-
-- 🏆 Top 4 Finalist — Tech Negotia Business Innovation Challenge.
-- 🌐 Google Student Ambassador 2026.
-- 💡 Stranger Code — Round 2.
-- 🚀 FedEx SMART Hackathon — Shaastra 2026.
-- 🛰️ ISRO Hackathon 2026 — Team Leader, AgroSense-AI.
-
----
-
-## Connect With Me
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=adarshpatil1209&theme=satan" width="100%" alt="Social profiles" />
+</p>
 
 <div align="center">
 
-**Always open to collaborating on interesting projects, exploring ideas and connecting with developers.**
+<a href="https://www.linkedin.com/in/adarsh-patil-409465383/">LinkedIn</a> ·
+<a href="https://adarshpatil.tech/">Portfolio</a> ·
+<a href="https://github.com/adarshpatil1209">GitHub</a> ·
+<a href="mailto:adarshpatil862@gmail.com">Email</a>
 
-[![Portfolio](https://img.shields.io/badge/adarshpatil.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://adarshpatil.tech/)
+<br/><br/>
 
-</div>
+**Build. Learn. Improve. Ship.**
 
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:0D1117&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:0D1117&height=110&section=footer" />
+
 </div>
