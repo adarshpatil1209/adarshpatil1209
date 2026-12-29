@@ -141,7 +141,7 @@
 
 **Always open to collaborating on interesting projects, exploring ideas and connecting with developers.**
 
-[![Portfolio](https://img.shields.io/badge/adarshpatil.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://adarshpatil.tech/)
+[![Portfolio](https://img.shields.io/badge/adarshpatil.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://adarshfolio.vercel.app/)
 
 [GitHub](https://github.com/adarshpatil1209) · [LinkedIn](https://www.linkedin.com/in/adarsh-patil-409465383/)
 
