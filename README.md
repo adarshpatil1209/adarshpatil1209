@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F3A5F&height=180&section=header&text=Adarsh%20Patil&fontSize=48&fontColor=E6EDF3&fontAlignY=38&desc=AI%2FML%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20Building%20Products&descAlignY=60&descSize=15" />
 
@@ -20,16 +21,6 @@
 - 🚀 Building practical products and exploring startup ideas.
 - 🧠 Currently learning RAG, LangChain, LLM applications and DSA.
 - 🎯 Focused on building real-world projects and becoming internship-ready.
-
----
-
-## Profile Snapshot
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adarshpatil1209&theme=github_dark" />
-
-</div>
 
 ---
 
@@ -70,13 +61,6 @@
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
 
 </div>
-
-### Technology Overview
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=adarshpatil1209&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=adarshpatil1209&mode=dark&v=2026-11-11" width="100%" alt="GitHub language and technology overview" />
-</picture>
 
 ---
 
