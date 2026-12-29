@@ -1,72 +1,86 @@
-# Adarsh Patil
+ <div align="center">
 
-### AI/ML Engineering Student | Full-Stack Developer | Product Builder
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F3A5F&height=180&section=header&text=Adarsh%20Patil&fontSize=48&fontColor=E6EDF3&fontAlignY=38&desc=AI%2FML%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20Building%20Products&descAlignY=60&descSize=15" />
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F3A5F&height=180&section=header&text=ADARSH%20PATIL&fontSize=42&fontColor=E6EDF3&fontAlignY=40)
+### AI/ML Engineering Student · Full-Stack Developer · Product Builder
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://adarshpatil.tech/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=58A6FF)](https://www.linkedin.com/in/adarsh-patil-409465383/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/adarshpatil1209)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:adarshpatil862@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:adarshpatil862@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E6EDF3)](https://github.com/adarshpatil1209)
+
+</div>
 
 ---
 
 ## About Me
 
 - 🎓 B.Tech CSE (AI & ML) student at KIT's College of Engineering, Kolhapur.
-- 💻 Interested in AI/ML, backend development and Generative AI.
-- 🚀 Building practical applications and exploring product development.
+- 💻 Interested in AI/ML engineering, backend development and GenAI applications.
+- 🚀 Building practical products and exploring startup ideas.
 - 🧠 Currently learning RAG, LangChain, LLM applications and DSA.
-- 🎯 Focused on real-world projects and internship opportunities.
+- 🎯 Focused on building real-world projects and becoming internship-ready.
 
 ---
 
 ## Profile Snapshot
 
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adarshpatil1209&theme=github_dark)
+<div align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adarshpatil1209&theme=github_dark" />
+
+</div>
 
 ---
 
 ## Tech Stack
 
-**Languages**
+<div align="center">
 
-![Languages](https://skillicons.dev/icons?i=python,cpp,c,js,html,css&theme=dark)
+### Languages
 
-**Frameworks and Libraries**
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css&theme=dark" />
 
-![Frameworks](https://skillicons.dev/icons?i=django,flask,react,tailwind&theme=dark)
+### Frameworks & Libraries
 
-**Databases and Tools**
+<img src="https://skillicons.dev/icons?i=django,flask,react,tailwind&theme=dark" />
 
-![Tools](https://skillicons.dev/icons?i=postgres,supabase,git,github,docker,figma,vscode&theme=dark)
+### Databases & Tools
 
-**Currently Exploring**
+<img src="https://skillicons.dev/icons?i=postgres,supabase,git,github,docker,figma,vscode&theme=dark" />
 
-![Exploring](https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark)
+### Currently Exploring
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
+
+</div>
 
 ---
 
 ## Featured Projects
 
-| Project | Description |
-|---|---|
-| [NestMate](https://github.com/adarshpatil1209/nestmate) | PG and room discovery platform for students and property owners. |
-| [MediSlot](https://github.com/adarshpatil1209/MP-clinic-appointment-system) | Clinic appointment booking and management system. |
-| [PomoXP](https://github.com/adarshpatil1209/Pomodoro-Study-Timer) | Productivity-focused Pomodoro timer. |
-| [AgroSense-AI](https://github.com/adarshpatil1209/AgroSense-AI) | AI-powered agricultural advisory project. |
+| Project | Description | Tech |
+|---|---|---|
+| [NestMate](https://github.com/adarshpatil1209/nestmate) | PG and room discovery platform connecting students and property owners. | Django, PostgreSQL |
+| [MediSlot](https://github.com/adarshpatil1209/MP-clinic-appointment-system) | Clinic appointment booking and management system. | Django, PostgreSQL |
+| [PomoXP](https://github.com/adarshpatil1209/Pomodoro-Study-Timer) | Productivity-focused Pomodoro timer. | React, Supabase |
+| [AgroSense-AI](https://github.com/adarshpatil1209/AgroSense-AI) | AI-powered agricultural advisory concept. | AI/ML |
 
 ---
 
 ## GitHub Activity
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=adarshpatil1209&bg_color=0D1117&color=9BAEC8&line=58A6FF&point=FFFFFF&area=true&area_color=1F3A5F&hide_border=true&custom_title=Contribution%20Activity)
+<div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=adarshpatil1209&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adarshpatil1209&bg_color=0D1117&color=8B949E&line=58A6FF&point=79C0FF&area=true&area_color=1F3A5F&hide_border=true&custom_title=Contribution%20Activity" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adarshpatil1209&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adarshpatil1209&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=79C0FF&text_color=C9D1D9" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=adarshpatil1209&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshpatil1209&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=adarshpatil1209&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=79C0FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" />
+
+</div>
 
 ---
 
@@ -80,10 +94,16 @@
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-Open to collaborations, interesting projects and opportunities to learn and build.
+<div align="center">
 
-[Portfolio](https://adarshpatil.tech/) · [LinkedIn](https://www.linkedin.com/in/adarsh-patil-409465383/) · [GitHub](https://github.com/adarshpatil1209)
+**Always open to collaborating on interesting projects, exploring ideas and connecting with developers.**
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:0D1117&height=100&section=footer)
+[![Portfolio](https://img.shields.io/badge/adarshpatil.tech-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF)](https://adarshpatil.tech/)
+
+</div>
+
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:0D1117&height=100&section=footer" />
+</div>
