@@ -116,14 +116,7 @@
 
 </div>
 
-### Contribution History — Last 26 Weeks
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=adarshpatil1209&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-log?username=adarshpatil1209&mode=dark&v=2026-11-11" width="100%" alt="Contribution history over the last 26 weeks" />
-</picture>
-
----
 
 ## Achievements
 
